@@ -23,4 +23,4 @@
 
 恢复单个文件时使用 `git show <固定提交>:<路径>` 写入新的位置并核对 SHA-256。恢复 V1.2 源码可先运行 `git bundle verify handoff/v1_2/q1_source.bundle`，再运行 `git clone -b q1-v1-2 handoff/v1_2/q1_source.bundle v1_2_restore`。Bundle 中的历史是 V1.2 源码快照，完整 V1 Git 历史和论文工程由上表的独立提交定位。
 
-本次整理只改成果导航。编译目录、论文原件、试验原件和审计文件继续使用历史路径，本批文件删除清单为空。
+历次整理保留所有原始路径与文件。编译目录、论文原件、实验原件和审计文件均可按原路径恢复。[阶段成果和历史资料导航](Archive/README.md)

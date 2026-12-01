@@ -6,11 +6,13 @@ V1 用组分 A、B、X 预测钙钛矿的筛选违背度，并把预测交付给
 
 | 成果 | 固定版本 |
 | --- | --- |
-| V1 论文和 LaTeX | 34 页历史论文与完整 LaTeX 工程，固定在 `7975548d5a8b66ecacac57875dc0b987dcd8472e`。[论文 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D/blob/7975548d5a8b66ecacac57875dc0b987dcd8472e/submission/final/Dapmcm26312030.pdf) · [LaTeX 源码](https://github.com/w4487997-a11y/APMCM-2026-Problem-D/tree/7975548d5a8b66ecacac57875dc0b987dcd8472e/paper) |
-| 写作与参考 | 官方模板、V1.2 写作计划、文献笔记、优秀论文和审核提示词。[模板](official_template/) · [写作计划](APMCM_D_%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C%E9%A1%B9%E7%9B%AE%E6%89%A7%E8%A1%8C%E4%B9%A6_V1.2.md) · [文献笔记](paper/literature/) · [写作参考](paper/reference_materials/) |
+| V1 论文和 LaTeX | 34 页历史论文与完整 LaTeX 工程，固定在 `7975548d5a8b66ecacac57875dc0b987dcd8472e`。[下载论文 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D/raw/7975548d5a8b66ecacac57875dc0b987dcd8472e/submission/final/Dapmcm26312030.pdf) · [LaTeX 工程](https://github.com/w4487997-a11y/APMCM-2026-Problem-D/tree/7975548d5a8b66ecacac57875dc0b987dcd8472e/paper) |
+| 写作与参考 | 官方模板、V1.2 写作计划、文献笔记、优秀论文和审核提示词。[完整官方模板](https://github.com/w4487997-a11y/APMCM-2026-Problem-D/tree/7975548d5a8b66ecacac57875dc0b987dcd8472e/official_template) · [原发布附件](2026%20APMCM%20%E8%AE%BA%E6%96%87%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83%E3%80%81%E8%AE%BA%E6%96%87%E6%A8%A1%E6%9D%BF%E3%80%81%E6%89%BF%E8%AF%BA%E4%B9%A6.zip) · [写作计划](APMCM_D_%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C%E9%A1%B9%E7%9B%AE%E6%89%A7%E8%A1%8C%E4%B9%A6_V1.2.md) · [文献笔记](paper/literature/) · [写作参考](paper/reference_materials/) |
 | Q1 与 Q2/Q3 科学交付 | Q1 用 02 拟合，Q2/Q3 用 02+03 拟合。V1.2 保留 3,703 条 04 预测，Q2/Q3 四个候选池另有 12,932 条预测。[交付清单](handoff/manifest.json) · [数据契约](DATA_CONTRACT.md) · [模型](handoff/v1/models/) · [V1.2 预测](handoff/v1_2/) |
 | QUBO、Kaiwu SDK 和真机 | 保留矩阵、候选枚举、本地退火、历史 SDK 及 SPQC 回执，分别参照各组的证据口径。[Q2/Q3 修订结果](handoff/q23_fix/ONE_PAGE.md) · [真机任务记录](handoff/q23_supplement/O13/README.md) · [早期可行性](deliverable/) |
 | 程序、复现与审计 | 原始输入取自保存的题面资料，按清单核对后运行。在新目录生成复验输出。[官方题面及输入](2026%20APMCM%20Problem%20D/) · [Q1 源码](q1/) · [测试](tests/) · [审计](audit/) · [归档和 SHA-256](V1_ARCHIVE_INDEX.md) |
+
+论文 PDF 的 SHA-256 为 `0eb9d87e75774a3451643ce0ea633d2c94ff8ad2eacf96954eb50208c3ec0630`。论文分支保留的早期说明中有 V2 字样，本页索引的这份 34 页 PDF 及对应工程属于 V1。阶段过程、未解决的历史疑点及复现依赖可从一个入口查阅。[历史资料导航](Archive/README.md)
 
 ## 关键结果
 
